@@ -22,13 +22,15 @@
 
 ## 백준 풀이 방법
 
-`baekjoon/_template`을 복사해서 문제 폴더를 만든다.
+문제 번호로 폴더를 만든다. 문제 설명(`README.md`)과 예제 입출력이 자동으로 생성된다.
 
 ```bash
-cp -r baekjoon/_template baekjoon/1000_A+B
+baekjoon/new.py 1000            # README + input/ + output/ + Main.java
+baekjoon/new.py 1000 py ts      # 지정한 언어의 풀이 템플릿만 복사 (py | java | ts)
+baekjoon/new.py 1000 -f         # 이미 있는 README·예제 파일 덮어쓰기 (풀이 파일은 안 건드림)
 ```
 
-예제마다 입력은 `input/in1.txt`, `input/in2.txt` …, 정답 출력은 `output/out1.txt`, `output/out2.txt` …에 넣고 테스트한다.
+예제 입력은 `input/in1.txt`, `input/in2.txt` …, 정답 출력은 `output/out1.txt`, `output/out2.txt` …에 저장된다. 직접 만든 테스트를 추가하려면 같은 규칙으로 `in6.txt` / `out6.txt`처럼 넣으면 된다.
 
 ```bash
 cd baekjoon/1000_A+B

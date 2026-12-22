@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<module type="JAVA_MODULE" version="4">
+  <component name="NewModuleRootManager" inherit-compiler-output="true">
+    <exclude-output />
+    <content url="file://$MODULE_DIR$">
+      <sourceFolder url="file://$MODULE_DIR$/baekjoon/1181_단어_정렬" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/baekjoon/1978_소수_찾기" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/baekjoon/2577_숫자의_개수" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/baekjoon/2798_블랙잭" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/baekjoon/2839_설탕_배달" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/baekjoon/4153_직각삼각형" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/baekjoon/_template" isTestSource="false" />
+    </content>
+    <orderEntry type="inheritedJdk" />
+    <orderEntry type="sourceFolder" forTests="false" />
+  </component>
+</module>

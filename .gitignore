@@ -6,7 +6,7 @@
 # Python
 __pycache__/
 *.pyc
-
+baekjoon/new.py
 # Java
 *.class
 out/
