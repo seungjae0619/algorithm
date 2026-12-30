@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # 백준 예제 테스트: 문제 폴더의 input/inN.txt를 넣고 출력과 output/outN.txt를 비교한다.
 #
-# 사용법 (문제 폴더에서):  ../test.sh [py|java|ts]
+# 사용법 (문제 폴더에서):  ../../test.sh [py|java|ts]
 #        (어디서든):       baekjoon/test.sh <문제폴더> [py|java|ts]
 # 언어를 생략하면 폴더에 있는 풀이 파일(main.py, Main.java, main.ts)을 모두 테스트한다.
 
